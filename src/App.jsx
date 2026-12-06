@@ -8,12 +8,15 @@ import { Toaster } from 'react-hot-toast'
 import BusquedaContainer from './components/BusquedaContainer' 
 import "animate.css"
 
+import Footer from "./components/Footer";
+import Slider from './components/Slider'
 
 
 function App() {
   return (
     <BrowserRouter>
       <NavBarContainer />
+      <Slider/>
       <Routes>
         <Route path="/" element={<ItemListContainer />} />
         <Route path="/category/:id" element={<ItemListContainer />} />
@@ -23,6 +26,7 @@ function App() {
         <Route path="/search/:termino" element={<BusquedaContainer />} /> 
       </Routes>
       <Toaster />
+      <Footer/>
     </BrowserRouter>
   )
 }

@@ -1,0 +1,14 @@
+.imgUniforme {
+  width: 100%;
+  height: 350px;       /* altura fija */
+  object-fit: cover;   /* recorta sin deformar */
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+@media (max-width: 768px) {
+  .imgUniforme {
+    height: 250px;     /* altura más pequeña en móviles */
+  }
+}
