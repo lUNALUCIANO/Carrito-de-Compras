@@ -10,7 +10,7 @@ import BusquedaContainer from './components/BusquedaContainer'
 import "animate.css"
 import Footer from "./components/Footer";
 import Slider from './components/Slider'
-import ChatBot from './components/ChatBot'
+import ChatBot from './components/chatbot.jsx'
 
 function App() {
   return (
